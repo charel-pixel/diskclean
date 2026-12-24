@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=diskclean
+Comment=Clean up disk space on Linux
+Exec=diskclean-gui
+Icon=diskclean
+Terminal=false
+Categories=Utility;
+Keywords=disk;clean;cache;space;
